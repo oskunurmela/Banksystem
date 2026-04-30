@@ -1,0 +1,105 @@
+{
+  "customers": [
+    {
+      "id": "8c04a101-2b29-4f1b-b84a-f460d5feae9d",
+      "name": "Antti",
+      "email": "Antti@gmail.com"
+    },
+    {
+      "id": "a6649d5d-abe1-42b9-96a4-7386b9080703",
+      "name": "Pekka",
+      "email": "Pekka@gmail.com"
+    }
+  ],
+  "accounts": [
+    {
+      "accountType": "checking",
+      "accountTypeName": "K\u00E4yttely\u00ADtili",
+      "id": "98c683cb-8a37-4f6f-9fb9-67a7ea923654",
+      "ownerId": "8c04a101-2b29-4f1b-b84a-f460d5feae9d",
+      "accountNumber": "FI52415719294123",
+      "createdAt": "2026-04-30T22:42:36.4480024+03:00",
+      "transactions": [
+        {
+          "type": "Deposit",
+          "amount": 200000,
+          "balanceAfter": 200000,
+          "timestamp": "2026-04-30T22:43:09.7591588+03:00",
+          "note": null
+        },
+        {
+          "type": "Withdrawal",
+          "amount": 100,
+          "balanceAfter": 199900,
+          "timestamp": "2026-04-30T22:43:20.7339117+03:00",
+          "note": null
+        },
+        {
+          "type": "Deposit",
+          "amount": 100,
+          "balanceAfter": 200000,
+          "timestamp": "2026-04-30T23:07:09.390714+03:00",
+          "note": "\u2190 FI08568858508242"
+        },
+        {
+          "type": "Withdrawal",
+          "amount": 190000,
+          "balanceAfter": 10000,
+          "timestamp": "2026-04-30T23:39:15.9507759+03:00",
+          "note": null
+        },
+        {
+          "type": "Deposit",
+          "amount": 5000,
+          "balanceAfter": 15000,
+          "timestamp": "2026-04-30T23:39:32.0549589+03:00",
+          "note": null
+        }
+      ],
+      "balance": 15000
+    },
+    {
+      "accountType": "savings",
+      "accountTypeName": "S\u00E4\u00E4st\u00F6tili",
+      "id": "a39b7f3c-38dd-4ca1-8b2e-87b9b94c7978",
+      "ownerId": "a6649d5d-abe1-42b9-96a4-7386b9080703",
+      "accountNumber": "FI08568858508242",
+      "createdAt": "2026-04-30T23:06:14.6684369+03:00",
+      "transactions": [
+        {
+          "type": "Deposit",
+          "amount": 10000,
+          "balanceAfter": 10000,
+          "timestamp": "2026-04-30T23:06:41.2022406+03:00",
+          "note": null
+        },
+        {
+          "type": "Withdrawal",
+          "amount": 100,
+          "balanceAfter": 9900,
+          "timestamp": "2026-04-30T23:07:09.3907038+03:00",
+          "note": "\u2192 FI52415719294123"
+        }
+      ],
+      "balance": 9900
+    },
+    {
+      "accountType": "investment",
+      "accountTypeName": "Sijoitustili",
+      "id": "b09aa03e-4b14-4a4f-86bc-7252d54a18c7",
+      "ownerId": "8c04a101-2b29-4f1b-b84a-f460d5feae9d",
+      "accountNumber": "FI60046721441525",
+      "createdAt": "2026-04-30T23:38:38.982964+03:00",
+      "transactions": [
+        {
+          "type": "Deposit",
+          "amount": 100000,
+          "balanceAfter": 100000,
+          "timestamp": "2026-04-30T23:38:51.0276743+03:00",
+          "note": null
+        }
+      ],
+      "balance": 100000
+    }
+  ]
+}
